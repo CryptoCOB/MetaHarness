@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metaharness-kernel"
+version = "0.1.0"
+description = "A runtime-neutral, evidence-first control-plane kernel for agent systems."
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
